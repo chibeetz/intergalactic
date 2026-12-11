@@ -58,7 +58,8 @@ Send your sounds to space!
 
 ---
 ## Watch and hear how it works!
-[![Static Badge](https://img.shields.io/badge/youtube-intergalactic%20demo-red?label=youtube&link=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbGWZWSRlrk8)](https://www.youtube.com/watch?v=bGWZWSRlrk8)
+[![Static Badge](https://img.shields.io/badge/youtube-intergalactic%20demo-red?style=plastic&label=youtube&link=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbGWZWSRlrk8)
+](https://www.youtube.com/watch?v=bGWZWSRlrk8)
 
-[![Static Badge](https://img.shields.io/badge/soundcloud%20-%20intergalactic%20example%20-%20rgba?labelColor=orange&color=purple)](https://soundcloud.com/chibeetz/intergalactic-baby)
+[![Static Badge](https://img.shields.io/badge/soundcloud%20-%20intergalactic%20example%20-%20rgba?style=plastic&labelColor=orange&color=purple)](https://soundcloud.com/chibeetz/intergalactic-baby)
 
