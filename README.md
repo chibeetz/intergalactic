@@ -35,7 +35,7 @@ Send your sounds to space!
 5. Compile and flash `src/main.cpp`.
 ---
 ## Hardware Controls - Knobs and Buttons
-<img src="/docs/product_photos/intergalactic%20diagram.png" alt="IAX11" width="500" />
+<img src="/docs/product_photos/intergalactic_diagram.png" alt="IAX11" width="500" />
 
 | **Control**   | **Pin**    | **Hardware Type**    | **Function**                                                                           | 
 |---------------|--------|------------------|------------------------------------------------------------------------------------|
