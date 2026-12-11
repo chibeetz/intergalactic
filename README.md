@@ -1,7 +1,14 @@
 
 # Intergalactic-AX11: A Cosmic Ring Modulator
+### **Watch and hear how it works!** 
+[![Static Badge](https://img.shields.io/badge/youtube-intergalactic%20demo-red?style=plastic&label=youtube&link=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbGWZWSRlrk8)
+](https://www.youtube.com/watch?v=bGWZWSRlrk8)
 
-Life feels so bustling these days. When's the last time you’ve looked up in the sky and just got lost? Wondering who and what immaculate worlds are just waiting too, staring back at you. Could you imagine what you would hear if you were ever able to get there? Well, with Intergalactic, you at least have a shot. Intergalactic is a ring modulator whose sole purpose is to blast you on a new sonic adventure and help redefine what it means to be amongst the stars. You can plug in your samples and take a hypersonic trip without needing to leave your bedroom.
+[![Static Badge](https://img.shields.io/badge/soundcloud%20-%20intergalactic%20example%20-%20rgba?style=plastic&labelColor=orange&color=purple)](https://soundcloud.com/chibeetz/intergalactic-baby)
+
+Life feels so bustling these days. When's the last time you’ve looked up in the sky and just got lost? Wondering who and what immaculate worlds are out there, staring back at you? Could you imagine what you would hear if you ever got there? With Intergalactic, you at least have a shot. 
+
+Intergalactic is a ring modulator whose sole purpose is to blast you on a new sonic adventure amongst the stars. You can plug in your samples and take a hypersonic trip without needing to leave your bedroom.
 
 Send your sounds to space!
 
@@ -16,10 +23,10 @@ Send your sounds to space!
 ## Technical Specifications
 
 * **Microcontroller:** Teensy 4.1 (NXP i.MXRT1062, 32-Bit ARM Cortex-M7)
-* **Audio CODEC:** SGTL5000 Audio Shield ($24\text{-bit} / 44.1\text{ kHz}$ I2S I/O)
-* **Target Latency:** $< 1.5\text{ ms}$ (buffer size: 128 samples)
+* **Audio CODEC:** SGTL5000 Audio Shield (24-bit / 44.1 kHz I2S I/O)
+* **Target Latency:** <1.5 ms (buffer size: 128 samples)
 * **Components:** 6x Clicky Pushbuttons, 5x Potentiometers, 2x OLED Screens, 1x LED
-* **I/O Options:** Dual-channel 3.5mm Stereo Jack, Line Out pads, and Class-Compliant USB Audio Interface for Ableton Live / DAW integration.
+* **I/O Options:** Dual-channel 3.5mm Stereo Jack, Line Out pads, and Class-Compliant USB Audio Interface for DAW integration.
 
 ---
 ## Hardware Setup & Build Instructions
@@ -57,9 +64,4 @@ Send your sounds to space!
 <img src="/docs/product_photos/intergalactic block diagram .svg" alt="diagram" width="2000" />
 
 ---
-## Watch and hear how it works!
-[![Static Badge](https://img.shields.io/badge/youtube-intergalactic%20demo-red?style=plastic&label=youtube&link=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbGWZWSRlrk8)
-](https://www.youtube.com/watch?v=bGWZWSRlrk8)
-
-[![Static Badge](https://img.shields.io/badge/soundcloud%20-%20intergalactic%20example%20-%20rgba?style=plastic&labelColor=orange&color=purple)](https://soundcloud.com/chibeetz/intergalactic-baby)
 
