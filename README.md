@@ -1,11 +1,13 @@
 
 # Intergalactic-AX11: A Cosmic Ring Modulator
 
-Life feels so bustling these days. When's the last time you’ve looked up in the sky and just got lost? Wondering who and what immaculate worlds are just waiting too, staring back at you. Could you imagine what you would hear if you were ever able to get there? Well, with Intergalatic, you at least have a shot. Intergalatic is a ring modulator whose sole purpose is to blast you on a new sonic adventure and help redefine what it means to be amongst the stars. You can plug in your samples or your guitar and take a hypersonic trip without needing to leave your bedroom.
+Life feels so bustling these days. When's the last time you’ve looked up in the sky and just got lost? Wondering who and what immaculate worlds are just waiting too, staring back at you. Could you imagine what you would hear if you were ever able to get there? Well, with Intergalactic, you at least have a shot. Intergalactic is a ring modulator whose sole purpose is to blast you on a new sonic adventure and help redefine what it means to be amongst the stars. You can plug in your samples and take a hypersonic trip without needing to leave your bedroom.
 
 Send your sounds to space!
 
-<img src="/docs/product_photos/IAX11.jpeg" alt="IAX11" width="500" />
+<img src="/docs/product_photos/intFIN.jpeg" alt="IAX11" width="500" />
+
+<img src="/docs/product_photos/intUpdfrnt.jpeg" alt="IAX11" width="500" />
 
 [intergalactic schematic](</docs/schematic + PCB/intergalactic schematic.pdf>)
 
@@ -32,14 +34,31 @@ Send your sounds to space!
 4. Set **CPU Speed:** `600 MHz`.
 5. Compile and flash `src/main.cpp`.
 ---
+## Hardware Controls - Knobs and Buttons
+<img src="/docs/product_photos/intergalactic%20diagram.png" alt="IAX11" width="500" />
+
+| **Control**   | **Pin**    | **Hardware Type**    | **Function**                                                                           | 
+|---------------|--------|------------------|------------------------------------------------------------------------------------|
+| Input Select  | Pin 35 | Momentary Button | Cycles input stage: Osc 1 → USB In → Aux In → Sleep/Off (dims LED & sleeps OLEDs). |
+| Osc 1 Shape   | Pin 34 | Momentary Button | Cycles waveform1 shape (Sine, Tri, Saw, Square, Pulse, S&H) & updates Screen 1.    |
+| Osc 2 Shape   | Pin 33 | Momentary Button | Cycles waveform2 carrier shape & switches Screen 2 animation.                      |
+| Master Bypass | Pin 32 | Momentary Button | Crossfades smoothly between processed FX and clean input.                          |
+| Delay Toggle  | Pin 31 | Momentary Button | Engages/disengages the modulated delay send & feedback loop.                       |
+| Filter Toggle | Pin 30 | Momentary Button | Switches between clean signal and envelope-controlled resonant filter.             |
+| Osc 1 Freq   | A17 | Potentiometer    | Sweeps internal oscillator frequency (20 Hz – 2400 Hz) & Screen 1 scroll speed.    |
+| Osc 2 Freq   | A16 | Potentiometer    | Sweeps ring modulator carrier frequency (20 Hz – 2400 Hz) & Screen 2 GIF speed.        |
+| Gravity Drift  | A13 | Potentiometer    | Controls LFO rate (0.2–3.5 Hz) & tape-warble depth (0–5 ms) with bottom dead-zone.     |
+| Filter Cutoff   | A12 | Potentiometer    | Sets base resonant filter cutoff (300 Hz – 3500 Hz), boosted dynamically.              |
+| Ring Dry/Wet   | A11 | Potentiometer    | Blends clean input vs. ring-modulated signal with 1.6x makeup gain.                    |
+
+---
 ## Audio Signal Architecture
 
-1. **Solar Flare (Ring Modulator):** Multiplies audio input with an array of carrier waveforms (Sine, Sawtooth, Triangle, Square, Pulse, Sample & Hold) switched via software-debounced hardware button.
-2. **Space Dust (Low-Pass Filter):** Dynamic high-end frequency reduction above 4500 Hz for chaotic cosmic control.
-3. **Gravity Drift (Modulated Delay):** Variable read-pointer delay buffer with exponential moving average (EMA) parameter smoothing and a low-pass filtered feedback loop for analog tape warble without digital zipper noise.
+<img src="/docs/product_photos/intergalactic block diagram .svg" alt="diagram" width="2000" />
+
 ---
 ## Watch and hear how it works!
-[![Static Badge](https://img.shields.io/badge/youtube%20-%20intergalactic%20walkthrough%20-%20red?labelColor=grey&color=red)](https://www.youtube.com/watch?v=_rT1fpMGm8Q)
+[![Static Badge](https://img.shields.io/badge/youtube-intergalactic%20demo-red?label=youtube&link=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbGWZWSRlrk8)](https://www.youtube.com/watch?v=bGWZWSRlrk8)
 
 [![Static Badge](https://img.shields.io/badge/soundcloud%20-%20intergalactic%20example%20-%20rgba?labelColor=orange&color=purple)](https://soundcloud.com/chibeetz/intergalactic-baby)
 
